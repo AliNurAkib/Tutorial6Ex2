@@ -15,7 +15,7 @@ namespace Tutorial6Ex2.Controllers
 
         public ActionResult About()
         {
-            ViewBag.Message = "Your application description page.";
+            ViewBag.Message = "Welcome to my Tutorial 6 project.";
 
             return View();
         }
